@@ -1,3 +1,5 @@
+package Strings;
+
 public class MaxOccCharacter2 {
     public static char findMaxOccurring(String str) {
         if (str == null || str.isEmpty()) {
