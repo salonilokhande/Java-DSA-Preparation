@@ -1,5 +1,4 @@
 package Strings;
-import java.util.*;
 class VowelCount{
     public static void main(String[]args)
     {
